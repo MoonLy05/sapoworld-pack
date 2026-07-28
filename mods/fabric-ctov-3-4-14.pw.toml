@@ -1,5 +1,5 @@
 name = "[fabric]ctov-3.4.14"
-filename = "download"
+filename = "[fabric]ctov-3.4.14.jar"
 side = "both"
 
 [download]
