@@ -1,0 +1,8 @@
+name = "lithostitched-fabric-1.20.1-1.4.11"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=lithostitched-fabric-1.20.1-1.4.11.jar"
+hash-format = "sha256"
+hash = "78c13369bd34be50faee673a0618871bb9314443fcd506d8bf5457c3f95d02c4"

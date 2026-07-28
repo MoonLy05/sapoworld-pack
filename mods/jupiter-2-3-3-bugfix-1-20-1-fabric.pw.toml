@@ -1,0 +1,8 @@
+name = "jupiter-2.3.3-bugfix-1.20.1-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=jupiter-2.3.3-bugfix-1.20.1-fabric.jar"
+hash-format = "sha256"
+hash = "fd81192510edb5488fae621d656feb0c8e2bc166cf574875a0854942b2e484de"

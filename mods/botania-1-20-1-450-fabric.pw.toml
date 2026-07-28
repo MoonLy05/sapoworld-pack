@@ -1,0 +1,8 @@
+name = "Botania-1.20.1-450-FABRIC"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Botania-1.20.1-450-FABRIC.jar"
+hash-format = "sha256"
+hash = "c49ea14e55c46d4097c9f9a05a43ede16c082eda6f408e69bd1f2c9e5bb0d44d"

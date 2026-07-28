@@ -1,0 +1,8 @@
+name = "oceansdelight-fdrf-fabric-1.0.2-1.20"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=oceansdelight-fdrf-fabric-1.0.2-1.20.jar"
+hash-format = "sha256"
+hash = "c87de6e5cd772c65d5f79e8b8fcbe04e6bad0e29b5caffde1141c59e9fde2754"

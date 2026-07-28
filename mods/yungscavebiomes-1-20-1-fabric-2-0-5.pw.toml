@@ -1,0 +1,8 @@
+name = "YungsCaveBiomes-1.20.1-Fabric-2.0.5"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsCaveBiomes-1.20.1-Fabric-2.0.5.jar"
+hash-format = "sha256"
+hash = "db1ee9c1d512c1e6e9587c312f53833d5f5ee19e13c2acc96474326e0354122e"

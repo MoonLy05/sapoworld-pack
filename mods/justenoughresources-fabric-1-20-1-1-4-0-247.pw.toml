@@ -1,0 +1,8 @@
+name = "JustEnoughResources-Fabric-1.20.1-1.4.0.247"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar"
+hash-format = "sha256"
+hash = "9fd8a909a27d89419abb18e4b416b030666df1398c0e77ac5c8e7342a8054734"

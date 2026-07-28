@@ -1,0 +1,8 @@
+name = "paladins-1.4.0_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=paladins-1.4.0%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "645a0db593993864b8b71fa44a0a295a2406d26f1faed473a96fa42cd9fdc879"

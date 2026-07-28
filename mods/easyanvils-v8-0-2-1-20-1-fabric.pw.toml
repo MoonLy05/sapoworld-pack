@@ -1,0 +1,8 @@
+name = "EasyAnvils-v8.0.2-1.20.1-Fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=EasyAnvils-v8.0.2-1.20.1-Fabric.jar"
+hash-format = "sha256"
+hash = "5e0099de319e8490353c9e0207150e08d2d7d3d78e78ab85b06d818de1f4f1ed"

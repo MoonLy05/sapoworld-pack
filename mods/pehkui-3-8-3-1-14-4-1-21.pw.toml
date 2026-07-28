@@ -1,0 +1,8 @@
+name = "Pehkui-3.8.3_1.14.4-1.21"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Pehkui-3.8.3%2B1.14.4-1.21.jar"
+hash-format = "sha256"
+hash = "3129e6fd47062007c815eebd1bd6739a8ecceacf5de2f74b22cce0b75fada75b"

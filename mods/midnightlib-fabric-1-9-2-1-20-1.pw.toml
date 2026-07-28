@@ -1,0 +1,8 @@
+name = "midnightlib-fabric-1.9.2_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=midnightlib-fabric-1.9.2%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "dd0aa2e43444cf20feecf30563aa416325f234354bf9ead99cc922bb320a099c"

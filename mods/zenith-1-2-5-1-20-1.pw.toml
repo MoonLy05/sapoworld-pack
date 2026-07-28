@@ -1,0 +1,8 @@
+name = "zenith-1.2.5-1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=zenith-1.2.5-1.20.1.jar"
+hash-format = "sha256"
+hash = "66d643a7c49d1e15be373cf9c6436c1cca7f22b15fd4dc0baefdec683debd08b"

@@ -1,0 +1,8 @@
+name = "cryonicconfig-fabric-1.0.0_mc1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=cryonicconfig-fabric-1.0.0%2Bmc1.20.1.jar"
+hash-format = "sha256"
+hash = "7d8026ecedf5e48690382b3b00311ec02027b145f4f1cd713f3ec3e6276ec9b4"

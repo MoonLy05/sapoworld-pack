@@ -1,0 +1,8 @@
+name = "botarium-fabric-1.20.1-2.3.4"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=botarium-fabric-1.20.1-2.3.4.jar"
+hash-format = "sha256"
+hash = "d829200b5dbb464970e2c8b913e39788fd8902e43c4018200d8580833b4d0324"

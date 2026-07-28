@@ -1,0 +1,8 @@
+name = "EnhancedQuarries-1.6.6"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=EnhancedQuarries-1.6.6.jar"
+hash-format = "sha256"
+hash = "8f78f161a60692190cafbdaafe8cf8ee5987a9b61cf87056e3e80e4c314c5d5e"

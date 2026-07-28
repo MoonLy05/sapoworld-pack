@@ -1,0 +1,8 @@
+name = "chococraft-1.20.1-fabric-0.9.12"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=chococraft-1.20.1-fabric-0.9.12.jar"
+hash-format = "sha256"
+hash = "ca0b895501bcff91e73498f6a77e1a988062898201b228476261b4f7c5775dbc"

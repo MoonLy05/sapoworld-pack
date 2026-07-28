@@ -1,0 +1,8 @@
+name = "lambdynamiclights-4.4.0_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=lambdynamiclights-4.4.0%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "69e4874c2034fffaf7a822987b27ed2f4efec11619d4bbc83a40b8052e326699"

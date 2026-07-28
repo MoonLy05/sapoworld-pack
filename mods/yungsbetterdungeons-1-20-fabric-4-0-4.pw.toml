@@ -1,0 +1,8 @@
+name = "YungsBetterDungeons-1.20-Fabric-4.0.4"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsBetterDungeons-1.20-Fabric-4.0.4.jar"
+hash-format = "sha256"
+hash = "6c69fd0316c448cf9c70b72dbea424a85be881f9adc3e7a56e8f0b08e3611fff"

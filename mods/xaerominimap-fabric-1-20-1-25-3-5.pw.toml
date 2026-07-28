@@ -1,0 +1,8 @@
+name = "xaerominimap-fabric-1.20.1-25.3.5"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=xaerominimap-fabric-1.20.1-25.3.5.jar"
+hash-format = "sha256"
+hash = "eb52fc980f1b91bfd5c3a1b621c5fb38be300e5135072d26b900f5b4d8afec62"

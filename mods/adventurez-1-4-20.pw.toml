@@ -1,0 +1,8 @@
+name = "adventurez-1.4.20"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=adventurez-1.4.20.jar"
+hash-format = "sha256"
+hash = "59663cb3d9d6dd16605ef5d18179889af730e9175871843c6b48a66168e8c11a"

@@ -1,0 +1,8 @@
+name = "skinlayers3d-fabric-1.10.1-mc1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=skinlayers3d-fabric-1.10.1-mc1.20.1.jar"
+hash-format = "sha256"
+hash = "4bab7916340af0cc9c8e91b198b69533b2c5fb02956d8cc98d7191dc627d3da4"

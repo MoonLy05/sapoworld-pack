@@ -1,0 +1,8 @@
+name = "CreativeCore_FABRIC_v2.12.34_mc1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=CreativeCore_FABRIC_v2.12.34_mc1.20.1.jar"
+hash-format = "sha256"
+hash = "606ad29a74cbafd1370abe085476f56ba318d0dead83c77ae0740b87dd5c4b95"

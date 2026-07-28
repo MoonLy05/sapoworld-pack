@@ -1,0 +1,8 @@
+name = "SmartBrainLib-fabric-1.20.1-1.15"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=SmartBrainLib-fabric-1.20.1-1.15.jar"
+hash-format = "sha256"
+hash = "8c118d39906c80c01fa4b05e8e0e47492dbf182be7a76916f29cdcfb7667f195"

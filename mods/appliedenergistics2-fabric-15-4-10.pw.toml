@@ -1,0 +1,8 @@
+name = "appliedenergistics2-fabric-15.4.10"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=appliedenergistics2-fabric-15.4.10.jar"
+hash-format = "sha256"
+hash = "f9acaa7425129a4b9d7a0d2d303888bf35b679a57019d8c04be1bb4d65a0f2d4"

@@ -1,0 +1,8 @@
+name = "EnchantmentDescriptions-Fabric-1.20.1-17.1.20"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=EnchantmentDescriptions-Fabric-1.20.1-17.1.20.jar"
+hash-format = "sha256"
+hash = "6a557e7c358e1614e8be49ddf8c36f4822f2368fabc23eefa2df96fe43473c4d"

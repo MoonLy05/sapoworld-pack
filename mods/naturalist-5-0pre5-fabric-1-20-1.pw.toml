@@ -1,0 +1,8 @@
+name = "naturalist-5.0pre5_fabric-1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=naturalist-5.0pre5%2Bfabric-1.20.1.jar"
+hash-format = "sha256"
+hash = "c1e5b37a8a476497e89c43962809401193b37c4af33a8e84f12ffe54cd85e786"

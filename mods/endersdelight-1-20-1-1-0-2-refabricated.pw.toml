@@ -1,0 +1,8 @@
+name = "EndersDelight-1.20.1-1.0.2.refabricated"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=EndersDelight-1.20.1-1.0.2.refabricated.jar"
+hash-format = "sha256"
+hash = "e74a4959489d21325e3f360b0a18e1eaea177c5f395177d24c2828642d5d898d"

@@ -1,0 +1,8 @@
+name = "betterendcitiesvanilla-1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=betterendcitiesvanilla-1.20.1.jar"
+hash-format = "sha256"
+hash = "e560f74287eef756b4a991c3364eb0ed87cf040409efbfd0c63346fe015369f7"

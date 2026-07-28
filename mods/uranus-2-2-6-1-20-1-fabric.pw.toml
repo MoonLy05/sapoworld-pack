@@ -1,0 +1,8 @@
+name = "uranus-2.2.6-1.20.1-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=uranus-2.2.6-1.20.1-fabric.jar"
+hash-format = "sha256"
+hash = "aab5cd0fdf6861577ecef9a43a380f6b5b0b62a743028a90c88834cb34661b87"

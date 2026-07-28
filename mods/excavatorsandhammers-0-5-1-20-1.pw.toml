@@ -1,0 +1,8 @@
+name = "excavatorsandhammers-0.5-1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=excavatorsandhammers-0.5-1.20.1.jar"
+hash-format = "sha256"
+hash = "175e25e61d6fc678059a54642ff775bd5ba06c2e7f14979258302173a075b35f"

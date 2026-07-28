@@ -1,0 +1,8 @@
+name = "kubejs-fabric-2001.6.5-build.16"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=kubejs-fabric-2001.6.5-build.16.jar"
+hash-format = "sha256"
+hash = "d62fa3f080bf8b8b1037dd76db4b17d12a9ece5551b2b4cbcaaf059f81805d15"

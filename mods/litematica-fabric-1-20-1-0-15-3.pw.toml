@@ -1,0 +1,8 @@
+name = "litematica-fabric-1.20.1-0.15.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=litematica-fabric-1.20.1-0.15.3.jar"
+hash-format = "sha256"
+hash = "e1dc0bf57292f1ca808e79d65f59c1253d56191949a071dbe102eddbd6857039"

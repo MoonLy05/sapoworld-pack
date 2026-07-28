@@ -1,0 +1,8 @@
+name = "GlitchCore-fabric-1.20.1-0.0.1.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=GlitchCore-fabric-1.20.1-0.0.1.1.jar"
+hash-format = "sha256"
+hash = "8cd722262900d9e6af5b4567f5539199494827e605441d9e9c1a12e1b3808307"

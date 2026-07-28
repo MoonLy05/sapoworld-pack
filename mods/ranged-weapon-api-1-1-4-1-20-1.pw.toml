@@ -1,0 +1,8 @@
+name = "ranged_weapon_api-1.1.4_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=ranged_weapon_api-1.1.4%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "afa0f8379aca3ca719a88b3c6c3ed8643177bf2b6dfadf8e0bf533154d6c904a"

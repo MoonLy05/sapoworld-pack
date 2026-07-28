@@ -1,0 +1,8 @@
+name = "YungsBetterCaves-1.20.1-Fabric-2.0.5"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsBetterCaves-1.20.1-Fabric-2.0.5.jar"
+hash-format = "sha256"
+hash = "634c080f85b9558ece81eec0f6c872999f542208e9c26da4100b62f37d7297d3"

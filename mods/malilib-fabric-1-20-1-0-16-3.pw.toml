@@ -1,0 +1,8 @@
+name = "malilib-fabric-1.20.1-0.16.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=malilib-fabric-1.20.1-0.16.3.jar"
+hash-format = "sha256"
+hash = "5ae189f27fbd49aa48e83e00251fe1d75c3e42c74f55575ae4e0a232ad0c3589"

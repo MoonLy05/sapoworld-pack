@@ -1,0 +1,1016 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/accessories-fabric-1-0-0-beta-48-1-20-1.pw.toml"
+hash = "030597bc9fac4e181c32818677ac05eacedc09af5ff7fb61db5df6a947e1319d"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra-fabric-1-20-1-1-15-20.pw.toml"
+hash = "96d335ff4e30280d87a368b4a8e8e84ea8c62b2f9162a3044185922f5df12ffa"
+metafile = true
+
+[[files]]
+file = "mods/advancednetherite-fabric-2-1-3-1-20-1.pw.toml"
+hash = "49bf61c18b789938455f28188504c72c7ccf44e86bc73cd5b8c504424ba18ea7"
+metafile = true
+
+[[files]]
+file = "mods/adventurez-1-4-20.pw.toml"
+hash = "d3ffc23728919091e2e1ce0680ae88aeb6a234b9033e8a4bf84a00865eba45d1"
+metafile = true
+
+[[files]]
+file = "mods/aether-1-20-1-1-5-2-beta-9-fabric.pw.toml"
+hash = "e0915dfbe01191732a894ad6138e9baaaebfaec404c688e71486238a975b368c"
+metafile = true
+
+[[files]]
+file = "mods/alienevo-1-1-2-fabric.pw.toml"
+hash = "1d1cb1c4b9fb84a5481e8a60e38de9818babaa5309e6f12e97fd6eee9f8d6ee6"
+metafile = true
+
+[[files]]
+file = "mods/amendments-1-20-2-2-3-fabric.pw.toml"
+hash = "26a77bb5ae4a2fd77eed727061cf8b6a122046213101acfe6e20fab51670a3a6"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-fabric-mc1-20-1-2-5-1.pw.toml"
+hash = "db8ea4dbc24615f6ce001e3991f3d9632c8cfe868557b4f84590fb98fb32a83e"
+metafile = true
+
+[[files]]
+file = "mods/applied-botanics-fabric-1-5-2.pw.toml"
+hash = "e9424a1bf9b97ffb7cb95c1d6759a9fdf188e288aab73e2a6632c58eec955f28"
+metafile = true
+
+[[files]]
+file = "mods/appliedenergistics2-fabric-15-4-10.pw.toml"
+hash = "790aa0bdaf37e4301218b31c9bf31c49fff0876592054a0ca1ab7ef2144a047c"
+metafile = true
+
+[[files]]
+file = "mods/archers-1-3-0-1-20-1.pw.toml"
+hash = "aa986118c61df35badac0d6f18885224416ee4e6e609aa730579af516a595e0b"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9-2-14-fabric.pw.toml"
+hash = "92d65d3c3f57d1181c80aeff67248552392be55fb20ffb88c80410b235e830be"
+metafile = true
+
+[[files]]
+file = "mods/athena-fabric-1-20-1-3-1-2.pw.toml"
+hash = "0d24aa0709b40bfc6e1c807a3e402bbc10f6c4e5cb27d20f9c9c0d8378a062e7"
+metafile = true
+
+[[files]]
+file = "mods/attributefix-fabric-1-20-1-21-0-4.pw.toml"
+hash = "799e932911ae5a406e3ce43e523c8c7ab4e5fb2ee09080bc45bcc35b1883c0e4"
+metafile = true
+
+[[files]]
+file = "mods/automobility-0-4-2-1-20-1-fabric.pw.toml"
+hash = "8a0aea1f84de6e6257cd094e80784e7b7b40d147e133771a689ddbbb733842e4"
+metafile = true
+
+[[files]]
+file = "mods/awesomedungeon-fabric-1-20-1-3-2-0.pw.toml"
+hash = "4924632225c17e52d79cad462207ba8e75199801a122a33bf3230a0bb90cad03"
+metafile = true
+
+[[files]]
+file = "mods/azurelib-fabric-1-20-1-3-1-3.pw.toml"
+hash = "912ce56bb2b972fd8ef23538856fe8b9d3d278298e096e0077d90fab7a7e2d73"
+metafile = true
+
+[[files]]
+file = "mods/azurelibarmor-fabric-1-20-1-2-0-14.pw.toml"
+hash = "04a5501ccd93877abc6cdd9f1848842888fb9fb8091dc60be010fcf4212d60ec"
+metafile = true
+
+[[files]]
+file = "mods/badpackets-fabric-0-4-3.pw.toml"
+hash = "9816b59529299e04bf1ee288f903e269a50db3e270948af5ea312341d212d58a"
+metafile = true
+
+[[files]]
+file = "mods/balm-fabric-1-20-1-7-3-38.pw.toml"
+hash = "f1202d9fb6e1d16c74067a8fed1af38363fe3a0aacb723ea7828f950653cc87d"
+metafile = true
+
+[[files]]
+file = "mods/bclib-3-0-14.pw.toml"
+hash = "ffcd5fc66bd84d3b446f93002992ef7d3bf2e525f4bb4ac4f4f53e80c22d863c"
+metafile = true
+
+[[files]]
+file = "mods/bendy-lib-fabric-4-0-0.pw.toml"
+hash = "47a6e758060a92280b2dbeba9c57ecf476a4569b5f1504913b21471b887032cd"
+metafile = true
+
+[[files]]
+file = "mods/better-nether-9-0-10.pw.toml"
+hash = "826ed199c847a060f016a3e4a9d4fe67197d889e598b23147fc81b5225a4c993"
+metafile = true
+
+[[files]]
+file = "mods/bettercombat-fabric-1-9-0-1-20-1.pw.toml"
+hash = "24654d149320e69e48d03d8885500b29521959736432b7890502db60d8fc050d"
+metafile = true
+
+[[files]]
+file = "mods/betterendcitiesvanilla-1-20-1.pw.toml"
+hash = "2fa1633d5bade8ab3fa4471d3b2b2d380e495233fdff96ac9ccd89970caf22a8"
+metafile = true
+
+[[files]]
+file = "mods/betterfurnacesreforged-1-20-1-1-1-2518-1-fabric.pw.toml"
+hash = "2f67c2274afd8d0c2976e7f6c8b3e110f32c00a6725514698d25e63bb23689f8"
+metafile = true
+
+[[files]]
+file = "mods/betterhp-fabric-5-1-2-1-20-1-fabric.pw.toml"
+hash = "1edbdfbd1db0c2fd20c957652afb82f0bec6849f31256b1603a06eb075419ada"
+metafile = true
+
+[[files]]
+file = "mods/biomesoplenty-fabric-1-20-1-19-0-0-96.pw.toml"
+hash = "670556c1adb24c2eb5e55537d0358eb3d074680dba23261cd6ed4d0a68071baf"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-fabric-1-20-1-20-2-13.pw.toml"
+hash = "509f8e760a4eeaf65546bcbd0046add65cde6fe4d201d53b29490cc3bc85d40e"
+metafile = true
+
+[[files]]
+file = "mods/botania-1-20-1-450-fabric.pw.toml"
+hash = "6d1fe8f6e318c1c8a446f008656ff9269f04ae75a14ad8eba5ea51347bf0c307"
+metafile = true
+
+[[files]]
+file = "mods/botaniacombat-1-20-1-3-0-4.pw.toml"
+hash = "c426fee80ec141efa6370b0f69ff2efa23bd27074d30a22791ca357236c87fe1"
+metafile = true
+
+[[files]]
+file = "mods/botarium-fabric-1-20-1-2-3-4.pw.toml"
+hash = "afc3a7c2384cb539a5c965bde3514cb52ddb4c1242bbf5dd6be25a6451cdb097"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api-5-2-3.pw.toml"
+hash = "1af9cefafaa52eb9acf91664881d44a0b478d94869004201dd80aed69cdbf8ae"
+metafile = true
+
+[[files]]
+file = "mods/carryon-fabric-1-20-1-2-1-2-7.pw.toml"
+hash = "de7f37963eadfe44e57428f6db2068048e103101401fdc1a3568b07adf7871b4"
+metafile = true
+
+[[files]]
+file = "mods/celestialsapien-1-0-6-1.pw.toml"
+hash = "ae71aa88e6eed78acbde15140e63aea0ce2d75d9bb6d68025e5dc91e79c45b8d"
+metafile = true
+
+[[files]]
+file = "mods/cerbonsapi-fabric-1-20-1-1-1-0.pw.toml"
+hash = "bb08f89d17f54fe1a53311b2b100971ad3d7142c007b98295cb6288b6983988b"
+metafile = true
+
+[[files]]
+file = "mods/chipped-fabric-1-20-1-3-0-7.pw.toml"
+hash = "d58256ce9d8dbaf6c9b4ad636f41da1dae7bc3ac0eb5d4aa706518f61c76a7fe"
+metafile = true
+
+[[files]]
+file = "mods/chisel-fabric-2-0-0-mc1-20-1.pw.toml"
+hash = "11619d9f8470631c897cb8066b891334853c6c9a9b34085f915aa31bcbc675ab"
+metafile = true
+
+[[files]]
+file = "mods/chococraft-1-20-1-fabric-0-9-12.pw.toml"
+hash = "b8c7307cae0c32bfbc101677be8d2a569f897a34abf74ea552c75f648d04e3f6"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-11-1-136-fabric.pw.toml"
+hash = "9489a589de1f5884cbade07aa025f3f3b97738fd5771664509ab943a3a60b527"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-6-5-102-fabric.pw.toml"
+hash = "83137a5a7e5f1153a684a7d30a4583fc995f4e8cbf665a2fdf54d7d0c8be3756"
+metafile = true
+
+[[files]]
+file = "mods/clumps-fabric-1-20-1-12-0-0-4.pw.toml"
+hash = "004e30be8d659462e69a0e9826eb5fd5ca597f7361691b0ef0070309295ca952"
+metafile = true
+
+[[files]]
+file = "mods/comforts-fabric-6-4-0-1-20-1.pw.toml"
+hash = "fc878f9ea736172312c14f4a1cdc5111119327d3cb4b844a1b573fbf283029cf"
+metafile = true
+
+[[files]]
+file = "mods/controlling-fabric-1-20-1-12-0-2.pw.toml"
+hash = "28407f5b3b62bbb2c27053c7f5397ca3b683893c30914494de8ffbd45dbe03d5"
+metafile = true
+
+[[files]]
+file = "mods/coroutil-fabric-1-20-1-1-3-7.pw.toml"
+hash = "e9c7ff9216ac70c4fc91c27801ee842aa4dc3b2af61bbb45c053e06e85d12147"
+metafile = true
+
+[[files]]
+file = "mods/craftingtweaks-fabric-1-20-1-18-2-8.pw.toml"
+hash = "f230043ecc152fb1980c2ec050147ef96f419e3f0f7b63d894b1a9c1c692ae2b"
+metafile = true
+
+[[files]]
+file = "mods/create-fabric-6-0-8-1-build-1744-mc1-20-1.pw.toml"
+hash = "70614fed41d152810f5ad280e36209b07bc01a3d1a794583f6af6d6bc36e1de7"
+metafile = true
+
+[[files]]
+file = "mods/creativecore-fabric-v2-12-34-mc1-20-1.pw.toml"
+hash = "01f6f752a2c253551c514fa3c5f7f7df0909fe0dd268f13e941723db95419116"
+metafile = true
+
+[[files]]
+file = "mods/croptopia-1-20-1-fabric-3-0-4.pw.toml"
+hash = "efdf341508622bbbf34ed5ae0f390b2cd29e2f575a53b7a1915c9797e60e37cd"
+metafile = true
+
+[[files]]
+file = "mods/cryonicconfig-fabric-1-0-0-mc1-20-1.pw.toml"
+hash = "7de98295b49a4c5ab827861b50cd6f95457c44f3c6a7231b48402b1db085219b"
+metafile = true
+
+[[files]]
+file = "mods/durabilitytooltip-1-1-6-fabric-mc1-20-4.pw.toml"
+hash = "abf23a454c184055d0025bef5feff605e12b6d7ad9f9be09b3f37ce04aa1296f"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps-3-11-4-minecraft-1-20-0-fabric.pw.toml"
+hash = "a30f744bdadb2bcb5974725ff8d7e299138303a9a792938846dbe3fe5c40de66"
+metafile = true
+
+[[files]]
+file = "mods/easyanvils-v8-0-2-1-20-1-fabric.pw.toml"
+hash = "643bc76707099d1e530fda22405115a0e80c45bd47e5eef7bb8b302cf4c7dcaa"
+metafile = true
+
+[[files]]
+file = "mods/easymagic-v8-0-1-1-20-1-fabric.pw.toml"
+hash = "5ceab2ae4990f6a6b309b3841101a598c6e9ac4e4e5431298128b5653936cfa5"
+metafile = true
+
+[[files]]
+file = "mods/elytraslot-fabric-6-4-4-1-20-1.pw.toml"
+hash = "f7250ea0ba25b6644f6955bbc0ead0c0ef6caf324ea8741b85bf0e0c4773947a"
+metafile = true
+
+[[files]]
+file = "mods/emi-1-1-22-1-20-1-fabric.pw.toml"
+hash = "3325224bd2a4f830943e3b2c1f3f04f8520d48b62c4be51995f3b27370835a2e"
+metafile = true
+
+[[files]]
+file = "mods/enchantinginfuser-v8-0-3-1-20-1-fabric.pw.toml"
+hash = "19814c58a22d940f4fcdf1f67cc84abb2d29faf77bf422d501b387022136efe5"
+metafile = true
+
+[[files]]
+file = "mods/enchantmentdescriptions-fabric-1-20-1-17-1-20.pw.toml"
+hash = "4defcc85a6c9d71f315589aaac72dfb97a6ef354172ec068259cb8d801716bc3"
+metafile = true
+
+[[files]]
+file = "mods/endersdelight-1-20-1-1-0-2-refabricated.pw.toml"
+hash = "da90c0cf6342ff317c5e89751d45290bdab2cdf52ef24f1b13169eaa4406a754"
+metafile = true
+
+[[files]]
+file = "mods/enhancedquarries-1-6-6.pw.toml"
+hash = "6d062985478a0c9af515c6b0590ad50c8434ec0d850aa0c2a7664a44d80f5cc3"
+metafile = true
+
+[[files]]
+file = "mods/epherolib-1-20-1-fabric-1-2-0.pw.toml"
+hash = "06fa4d41a3c37d182380f4b51b3da1525439bc54f1d4c82e3cff1e7c564738c5"
+metafile = true
+
+[[files]]
+file = "mods/excavatorsandhammers-0-5-1-20-1.pw.toml"
+hash = "204a97bd7a1d813499b4016fe722db20155ce92416458e56395539dd16bbe89f"
+metafile = true
+
+[[files]]
+file = "mods/explore-ruins-aether-1-0-0-fabric-1-20-1.pw.toml"
+hash = "6fc0f2f016770bdc809c1444fdb9841135a307ff2a23e096d0685fa972446fea"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0-92-6-1-11-14-1-20-1.pw.toml"
+hash = "b45da383aeb8bcb18d56bdf25fca9977b248cff699edfad711368497a0c934e3"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0-92-6-1-20-1.pw.toml"
+hash = "ac4bc28bf3668caa7656787f8d6bc82e26fa1ae1bf7d7fe612db94c530dcca41"
+metafile = true
+
+[[files]]
+file = "mods/fabric-ctov-3-4-14.pw.toml"
+hash = "f00230732445165b1de719da27187e9c642063e32b183b897267d886d54752f7"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin-1-13-8-kotlin-2-3-0.pw.toml"
+hash = "f6a005fdf43075ee843c4a8772bb2664e06705d4ae89a194f92b0347cf40fd1c"
+metafile = true
+
+[[files]]
+file = "mods/factoryapi-1-20-1-2-2-7-fabric.pw.toml"
+hash = "01e05e2dee77e0cb752ab111523a5fb15ce0376ad623ccdcb4597bb0b88d704d"
+metafile = true
+
+[[files]]
+file = "mods/fakerlib-0-1-5.pw.toml"
+hash = "4b222c62f3fb57146a77acf267784680c9cc1f28df48dcfa65beafaa1d2f0a90"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree-1-20-1-4-1-0.pw.toml"
+hash = "a95c4dd1d2a96856dc672218053b8fa8e6293294850bc22aadbba1c0648369e5"
+metafile = true
+
+[[files]]
+file = "mods/farmersdelight-1-20-1-2-4-1-refabricated.pw.toml"
+hash = "7838ca96a7b7e732e9e90b4f28fe5f6f07f64ade5044fc8993c2e5047ab6437e"
+metafile = true
+
+[[files]]
+file = "mods/farmersstructures-1-0-0-1-20-fabric.pw.toml"
+hash = "57f25da164397a9d396c16f0ba55c8aec21645f976a84330d4f1d1a355c8be7e"
+metafile = true
+
+[[files]]
+file = "mods/forgeconfigapiport-v8-0-3-1-20-1-fabric.pw.toml"
+hash = "9f00d8105508d3a7cf6461bbbbbb0c016e771ac439777b0846d645a3ce0acb83"
+metafile = true
+
+[[files]]
+file = "mods/fossil-fabric-1-20-1-9-3-0-3.pw.toml"
+hash = "44f1c8d516a615398f5cf418961c3295f63c6ebe7f7e3f651564826ee8b67b81"
+metafile = true
+
+[[files]]
+file = "mods/framework-fabric-1-20-1-0-7-15.pw.toml"
+hash = "531b021a4c31c6fee5ffd10b0f0c49db9b6236c14e65cda858bea04d7169b5e3"
+metafile = true
+
+[[files]]
+file = "mods/fusion-1-2-11a-fabric-mc1-20-1.pw.toml"
+hash = "b45f779407ecb161cf1445db1826e252951e466f00eb24b3eadadfc42311c8b1"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-fabric-1-20-1-4-8-2.pw.toml"
+hash = "24b277fecb9c5dbabda2d3de6c9f24dace33155a14de07a5491fba8ec0cb1952"
+metafile = true
+
+[[files]]
+file = "mods/getittogetherdrops-fabric-1-20-1-3-1.pw.toml"
+hash = "b22852027a60879280835634b38199d9e0a91365dda837d5860184c96274978f"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore-fabric-1-20-1-0-0-1-1.pw.toml"
+hash = "2107b6b7b0bb7cfb92d110047a4488df32843771854293d4008ddd789b701832"
+metafile = true
+
+[[files]]
+file = "mods/goblintraders-fabric-1-20-1-1-11-5.pw.toml"
+hash = "77ddc13705aa69f4f5c3cb9dc4a3488d1c727ca2c2563709538f2425e5af580f"
+metafile = true
+
+[[files]]
+file = "mods/graves-3-0-3-1-20-1.pw.toml"
+hash = "faec7ecba33c948fde55330424b0cc6498b463bf00f35aca7e79dcc7522b01a0"
+metafile = true
+
+[[files]]
+file = "mods/handcrafted-fabric-1-20-1-3-0-6.pw.toml"
+hash = "fae5349983a6e978682e2a65d20e4aac1a71af1af7b8b69075a37d6d91e179e1"
+metafile = true
+
+[[files]]
+file = "mods/hephaestus-1-20-1-3-6-4-305.pw.toml"
+hash = "1d45f09f4753ec7195c5030d5202294e8417d4b19956e520c5dc56aa250db1ac"
+metafile = true
+
+[[files]]
+file = "mods/horseman-1-20-1-1-3-14-fabric.pw.toml"
+hash = "108ade591c8e56a735d2cbfa2e0e3909f0e7790536ca1df949bca582d0166284"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic-1-1-0.pw.toml"
+hash = "fae768ac5f059ee67c216ff08ca8c1cba7f5b8a2f981db14fb159d67617a3c70"
+metafile = true
+
+[[files]]
+file = "mods/iceandfirece-1-2-2-1-20-1-fabric.pw.toml"
+hash = "e58a244bc505eb603c7f17b63ad002f9a5e2b814180e2b7b5a6c2ec6bca6ea78"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aircraft-1-4-0-1-20-1-fabric.pw.toml"
+hash = "a2436404089a175e1c412c123c41a5d2726b0c070e9d657496448da3da8ab763"
+metafile = true
+
+[[files]]
+file = "mods/immersive-armors-1-7-1-1-20-1-fabric.pw.toml"
+hash = "877ff65ba4a018d592124542d049a1cac1c8786d88db62417b773c5494674c13"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings-0-6-8-1-20-1-fabric.pw.toml"
+hash = "c633b1e902cae4ff94b813e9b597ceba16d6647c42d6ed9963c251f44bfabf99"
+metafile = true
+
+[[files]]
+file = "mods/indium-1-0-36-mc1-20-1.pw.toml"
+hash = "c7456b26f983222c2c91f0ea5696d6f7862a0079644ee012aab6725468a9f4a2"
+metafile = true
+
+[[files]]
+file = "mods/inventoryprofilesnext-fabric-1-20-1-10-19.pw.toml"
+hash = "88739d96c33a7598691c74f93e6ee20a85a7bbf88a1ad18189f5dcd13af57bc6"
+metafile = true
+
+[[files]]
+file = "mods/iris-1-7-6-mc1-20-1.pw.toml"
+hash = "0896d73f22715382bc83d4aa727f39a0e48b894d223785cb45b06f7ad0863366"
+metafile = true
+
+[[files]]
+file = "mods/ironbookshelves-1-20-1-1-4-11-fabric.pw.toml"
+hash = "673a180e24a26101d4df3a3d30914a125e1fbdd439d01c9b2ff393818c2692c5"
+metafile = true
+
+[[files]]
+file = "mods/ironchests-5-0-2-fabric.pw.toml"
+hash = "a39e427f3992a74c2ba3d910a747a4104e15b82c4de45f36f6cfa6218163123f"
+metafile = true
+
+[[files]]
+file = "mods/jade-1-20-fabric-11-13-1.pw.toml"
+hash = "d3d66c238fb4506ab405791e1e1336e5ee1c716b9b9d7029e8ee9b68d62a16eb"
+metafile = true
+
+[[files]]
+file = "mods/jamlib-fabric-1-3-5-1-20-1.pw.toml"
+hash = "a280fe350dbef3b6fc3370d0ab6b2c20b5ac8de572e2ebaf1146ce56539e4bdf"
+metafile = true
+
+[[files]]
+file = "mods/jei-1-20-1-fabric-15-20-0-129.pw.toml"
+hash = "1e53b5078dfcc84f41b7e16b01bb9fac9966e2bec52483a5d6f19147f3a85ee9"
+metafile = true
+
+[[files]]
+file = "mods/jobsaddon-1-1-6.pw.toml"
+hash = "43685bfdaa708222471e1561800e7439f809c4a681a21e801db07a445ddb03f7"
+metafile = true
+
+[[files]]
+file = "mods/jupiter-2-3-3-bugfix-1-20-1-fabric.pw.toml"
+hash = "9834f7ff5489c539fee9a48fc332216fe8188a2c6e5f14ece1d13512bd32a1a2"
+metafile = true
+
+[[files]]
+file = "mods/justenoughresources-fabric-1-20-1-1-4-0-247.pw.toml"
+hash = "0d989f15657883568eb84794da45ab39164f4f8595c3adf3dffbe3d342255bf5"
+metafile = true
+
+[[files]]
+file = "mods/justzoom-fabric-2-1-0-mc-1-20-1.pw.toml"
+hash = "2d5669b5fa238797e7ab576509950cf7da41ce3943058a56a461626c2548ac1d"
+metafile = true
+
+[[files]]
+file = "mods/konkrete-fabric-1-8-1-mc-1-20-1.pw.toml"
+hash = "fc9a9c592e70f067bdd6681d150c9312c7b2ae5c907fa096f13fec89d44209ef"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-fabric-2001-6-5-build-16.pw.toml"
+hash = "4b26b37e3979817623c3ffd8e9ef07ae9e5e2bd1702f9b64a1e96664eb4565c4"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights-4-4-0-1-20-1.pw.toml"
+hash = "45e497c3026e936a0e8cd13ae4b67b7d3ddaf8629af32c97832a64e08d50a49b"
+metafile = true
+
+[[files]]
+file = "mods/lavender-0-1-9-1-20.pw.toml"
+hash = "2a54020a4b440ac98d633d0e78392b5a4b5cc350c49c2b9d0170a3bf13c379d2"
+metafile = true
+
+[[files]]
+file = "mods/levelz-1-4-13.pw.toml"
+hash = "839feb9074056193346bad29f633d75798c68a276a3c2387a36e892a85257737"
+metafile = true
+
+[[files]]
+file = "mods/libipn-fabric-1-20-4-0-2.pw.toml"
+hash = "2c66836b6bee9db44e835a39ea84fc79fba2cb501f0aaa4f71f372d2f634b143"
+metafile = true
+
+[[files]]
+file = "mods/libraryferret-fabric-1-20-1-4-0-0.pw.toml"
+hash = "bcd432a2398dc582380b44da86d752c4184fad744344f1875368c002b231720f"
+metafile = true
+
+[[files]]
+file = "mods/libz-1-0-3.pw.toml"
+hash = "a5830a138d4686a66728bee01cce4947d12b0c44c79c297cee6f7d11692e063c"
+metafile = true
+
+[[files]]
+file = "mods/litematica-fabric-1-20-1-0-15-3.pw.toml"
+hash = "d6da8bcfc90b1db845148acfe78ab283188f30e077c6f00aadf808b798e67e22"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched-fabric-1-20-1-1-4-11.pw.toml"
+hash = "b2f348e27ac1b56afee6e39410e01d7895aa8a698c6b26d188fc190e8f0dff9a"
+metafile = true
+
+[[files]]
+file = "mods/livingthings-fabric-1-20-1-2-3-0.pw.toml"
+hash = "5678d4ed35be6b2dab9cc53baee46d7d848945330baa261d4d0c94004a94280a"
+metafile = true
+
+[[files]]
+file = "mods/lockandblock-0-10-1-1-20-1.pw.toml"
+hash = "d06832e81f230c808254e418a9be52734ec4b364511c5c4a807a16e88d657c84"
+metafile = true
+
+[[files]]
+file = "mods/lootr-fabric-1-20-0-7-35-86.pw.toml"
+hash = "a2b6f44a423f26d11e03ddb2785bf3dd2f1f47c4130415d805c29a27c6dbb3d1"
+metafile = true
+
+[[files]]
+file = "mods/magnumtorch-v8-0-2-1-20-1-fabric.pw.toml"
+hash = "76a3580c32db002b59e191e55815431a8523965bac489b9f7aefbc6c6a31f9e0"
+metafile = true
+
+[[files]]
+file = "mods/malilib-fabric-1-20-1-0-16-3.pw.toml"
+hash = "6fda48e6d108c15bc0ccd1a720f74271f4905f3b810144af4c9d4ff8c7a08d7f"
+metafile = true
+
+[[files]]
+file = "mods/mcpitanlib-3-4-3-1-20-1-fabric.pw.toml"
+hash = "5799b47d8176c3e40e2b9b33511912b88495ecc2e46fa72b99b1c55c0e41eeb5"
+metafile = true
+
+[[files]]
+file = "mods/mcw-bridges-3-1-0-mc1-20-1fabric.pw.toml"
+hash = "244b2e3a4df13b893d9d8c5be11e29b0be1943df3be33fcef0d1f321ef163e4e"
+metafile = true
+
+[[files]]
+file = "mods/mcw-mcwfences-1-2-1-mc1-20-1fabric.pw.toml"
+hash = "c16ec0d43484d5b43453fc7cae04c873b690d742882aa1c61854de42db48c1dc"
+metafile = true
+
+[[files]]
+file = "mods/measurements-fabric-1-20-1-2-0-1.pw.toml"
+hash = "82687d2b1ce4303dc61c0b1fef756d48cbb4b9f60194ffd33364b5d301676480"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib-fabric-1-9-2-1-20-1.pw.toml"
+hash = "4607dfeb511037739d32208186046ca867ab0d3b08026e465415e2208e71e259"
+metafile = true
+
+[[files]]
+file = "mods/mobs-of-mythology-fabric-3-0-0.pw.toml"
+hash = "3b8af3dbca2fb8102993de9a54b6e8396d02920c162ee8423b03a81248ccb658"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-fabric-5-25-2-mc1-20-1.pw.toml"
+hash = "d9f0234e9c1bc25f81aefa8754c77da0ac714c7a4d78e67a6ba264a9511991ce"
+metafile = true
+
+[[files]]
+file = "mods/modmenu-7-2-2.pw.toml"
+hash = "ca10f19b2c83ba8a3cfd777ea1542a9921864f567a51dcf915b47768d2e76a8e"
+metafile = true
+
+[[files]]
+file = "mods/moonlight-1-20-2-16-22-fabric.pw.toml"
+hash = "0270a83223e481ad64c788435faf5b722f0a1009184661aa06bfeca85bcd16b0"
+metafile = true
+
+[[files]]
+file = "mods/morehitboxes-fabric-1-20-1-1-9-3.pw.toml"
+hash = "c9945e6557b272254392d42ea3810b3433394bda5e7422843d1f4080ce924510"
+metafile = true
+
+[[files]]
+file = "mods/mots-fabric-1-20-1-1-3-0.pw.toml"
+hash = "3ccfa3cb1845715cb9a20dbca0d69d7770de01cc18af422d797a424c882343d2"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks-fabric-mc1-20-2-26.pw.toml"
+hash = "c23f5b09f29b6bffa2eee6e2404fc58ca1d85fa89f0f11c984ef5b4e31c9c9d6"
+metafile = true
+
+[[files]]
+file = "mods/mutantmonsters-v8-0-8-1-20-1-fabric.pw.toml"
+hash = "c8f591fc8dcbc73b369462f68b1b5ae205fe8ab4ce548e9dcb9957afcc7ef2c1"
+metafile = true
+
+[[files]]
+file = "mods/naturalist-5-0pre5-fabric-1-20-1.pw.toml"
+hash = "5ebd2df24e2ecbbf43503e5d734d76cfb4803743007c07d9cab9a8b2a6f51f21"
+metafile = true
+
+[[files]]
+file = "mods/naturescompass-1-20-1-2-2-3-fabric.pw.toml"
+hash = "4378676d205a4dfa26e05a77365363e51c5d13ca125bf19d7ba2e3c8dc6738ff"
+metafile = true
+
+[[files]]
+file = "mods/netherchested-v8-0-4-1-20-1-fabric.pw.toml"
+hash = "bf3166bd02bd6e886cd53635978951386523d6a302971b634f7937adfd9ca519"
+metafile = true
+
+[[files]]
+file = "mods/oceansdelight-fdrf-fabric-1-0-2-1-20.pw.toml"
+hash = "5ac94dd23314b5c5aaadffc53913dcfefacf1dc462777cda8354ff2579e9769f"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims-fabric-1-20-1-0-25-8.pw.toml"
+hash = "71868ab2e2603a67833979e6d60770784b724054ecfe2d0cec162d6f57a48bf6"
+metafile = true
+
+[[files]]
+file = "mods/openblockselevator-0-0-3-1-20-1.pw.toml"
+hash = "3dc8f7b9dd2b6676144f8119a79d445101201ae7e80466d9c64dbea931fe0037"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib-0-11-2-1-20.pw.toml"
+hash = "1240338cc9db539e70e7a19392f3008152ebee43d07f38579aa52b22b4e28fe7"
+metafile = true
+
+[[files]]
+file = "mods/paladins-1-4-0-1-20-1.pw.toml"
+hash = "c7dbcfde2fc67f7de2979f1eb75adfc33266563e03f7faf9cb95aadbef1d8faf"
+metafile = true
+
+[[files]]
+file = "mods/palladium-4-4-2-1-20-1-fabric.pw.toml"
+hash = "65a7800cb85c8fdfa88bf03c50fe4d1bdfa14d74e6670d70fc0f0777a50a1e82"
+metafile = true
+
+[[files]]
+file = "mods/patchouli-1-20-1-84-1-fabric.pw.toml"
+hash = "8959a30ca7f5fa0bed74388ae61d19ef87665f9c0b4f64f2cf723ffda4bc0b0e"
+metafile = true
+
+[[files]]
+file = "mods/pehkui-3-8-3-1-14-4-1-21.pw.toml"
+hash = "da0ff0f3f9ac64bdff046f55d0a04d617d1aaa8c72f61598398b4b1d7caa9891"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api-2-1-4-1-20-1.pw.toml"
+hash = "48b94cd5f63a52f931b47d7bfaf7a00d080b834bb0ebe51d52cdcccb8faea047"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib-fabric-1-0-2-rc1-1-20.pw.toml"
+hash = "2d2f6732257d0cb45c59e8dafbf13b3c2515980b53a6946ca6d56860d79f69ea"
+metafile = true
+
+[[files]]
+file = "mods/plushables-1-1-4.pw.toml"
+hash = "1d186b166592de122b71f14f82de0f9aef198b8410dee8d25a5c335ed59a25c9"
+metafile = true
+
+[[files]]
+file = "mods/polymer-bundled-0-5-20-1-20-1.pw.toml"
+hash = "74ebb8ab9ca373dc6a8dd050a3dd5b9228470ad256a117f6429fd8dad6dce6c2"
+metafile = true
+
+[[files]]
+file = "mods/polymorph-fabric-0-49-10-1-20-1.pw.toml"
+hash = "70c2ba9353b9afb4a61108493c905b404472e9298a5226a7c4350371e579e7df"
+metafile = true
+
+[[files]]
+file = "mods/potionring-fabric-1-20-1-2-1.pw.toml"
+hash = "211721a4cfe6f99420e5d7c26a75762776d8afdf24c58badf482a34cb56d34de"
+metafile = true
+
+[[files]]
+file = "mods/powah-5-0-11.pw.toml"
+hash = "1f854a4154f60a4d95e804c907df7baa6a2fb0d362d0869d39b00578c9106d52"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v8-1-33-1-20-1-fabric.pw.toml"
+hash = "755700e0d5368c15c2733378f4b3acc7bd880fe22417180b4f8b16404b4eac96"
+metafile = true
+
+[[files]]
+file = "mods/ranged-weapon-api-1-1-4-1-20-1.pw.toml"
+hash = "60b43655f780b587ec972c8558cd4bfd6c9939816fe57a6bd94f8503a16bbf31"
+metafile = true
+
+[[files]]
+file = "mods/resourcefulconfig-fabric-1-20-1-2-1-3.pw.toml"
+hash = "07d691e598d148c3ffc7e8015560e22edf2526a2bb87a84c3ce567a65dbf186a"
+metafile = true
+
+[[files]]
+file = "mods/resourcefullib-fabric-1-20-1-2-1-29.pw.toml"
+hash = "d282daf132a49efc43b50ba428fa82c285da6fcfb98b38b949d83939ceced7a5"
+metafile = true
+
+[[files]]
+file = "mods/rhino-fabric-2001-2-3-build-10.pw.toml"
+hash = "65352c77a7de60e5ba7b940b8ddb355effcaad0025e41ec71d9070f04077977f"
+metafile = true
+
+[[files]]
+file = "mods/ribbits-1-20-1-fabric-3-0-5.pw.toml"
+hash = "04d4fcb49a91c705bad5e70a8342ca2ebd3d69e73acedba9097fca9fc18276f1"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest-fabric-4-6-0-1-20-1.pw.toml"
+hash = "b3c86b261a16094c2c0033a85a624c821a193deb9dd2cb92813cb97f9e97558e"
+metafile = true
+
+[[files]]
+file = "mods/rogues-1-2-0-1-20-1.pw.toml"
+hash = "c52efb887beb91ea3a9828c8f4376fdeab59aaa627c632583e550a27f47f72b8"
+metafile = true
+
+[[files]]
+file = "mods/roughlyenoughitems-12-1-785-fabric.pw.toml"
+hash = "e46ee1b8e6f4f2b0504526acb9e2fa61178516b8860a317ec88fdd4e3507f6b3"
+metafile = true
+
+[[files]]
+file = "mods/runes-0-9-13-1-20-1.pw.toml"
+hash = "857dda931e8ebd3498036a4864e9f1c7a004eb4a20a82c608e7f98484bfc048d"
+metafile = true
+
+[[files]]
+file = "mods/searchables-fabric-1-20-1-1-0-3.pw.toml"
+hash = "df69960ec5915789dedb05a075650b33589628d34e0508115a3f3759f2e4c988"
+metafile = true
+
+[[files]]
+file = "mods/sereneseasons-fabric-1-20-1-9-1-0-2.pw.toml"
+hash = "b4d756243a8fcd4c0fb965ecafde329402d32be59ee04764ff442e4e52d6350b"
+metafile = true
+
+[[files]]
+file = "mods/shieldapi-1-0-1-1-20-1.pw.toml"
+hash = "1e85fd945245e6b4ee264b2488571ee355b4f38dac9bc2a5d81fff19cf7416d8"
+metafile = true
+
+[[files]]
+file = "mods/simplyswords-1-56-0-1-20-1.pw.toml"
+hash = "930448db218c23b1ab75072b7ad4dc6ee7836ff3e936bcc2537b006444a21f86"
+metafile = true
+
+[[files]]
+file = "mods/skinlayers3d-fabric-1-10-1-mc1-20-1.pw.toml"
+hash = "2b7cec3ce81ac75d54d61607129b3010028495e32fa0901b7aaf89739ad357e0"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib-fabric-1-20-1-1-15.pw.toml"
+hash = "4e8216a87e32520cab96f8f852ca0621c9c4fb94c6efb3ab3c2a4f7823088021"
+metafile = true
+
+[[files]]
+file = "mods/sodium-fabric-0-5-13-mc1-20-1.pw.toml"
+hash = "ec05ab00aafa2c0c833dd2e4858372a0f26ba4d5a3337c41b344446e965c3b7a"
+metafile = true
+
+[[files]]
+file = "mods/soulslike-weaponry-1-3-1-1-20-1-fabric.pw.toml"
+hash = "f57e89f5036fcb271e277d679fd7c749e81a1780686f23601bc514cc168c9bba"
+metafile = true
+
+[[files]]
+file = "mods/spell-engine-0-15-12-1-20-1.pw.toml"
+hash = "e8efc3ddb287f2f81a727bdb4404edd7db68a0bba1384cc5c633cb58cad6f9a6"
+metafile = true
+
+[[files]]
+file = "mods/spell-power-0-12-0-1-20-1.pw.toml"
+hash = "58156445aaf7e3ec2502c257e2b97e767e51ecdcdcd5d24f17cd7775371eafb3"
+metafile = true
+
+[[files]]
+file = "mods/spiceoffabric-1-6-2-mc1-20-1.pw.toml"
+hash = "a29623c2d982efb34cf68ef002f2490ee6e6842d19d929f27405dc2c29b443b4"
+metafile = true
+
+[[files]]
+file = "mods/structure-pool-api-1-0-1-20-1.pw.toml"
+hash = "5f6ff49cd1430f6b52696a217f30e6c02aee5946e200a6cd2ae66e84e54829a0"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642configlib-1-1-8a-fabric-mc1-20.pw.toml"
+hash = "4a9ad0a92ff915250df1ed57462d55c51a93d5f354aa4c9100ff90a278298e06"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642corelib-1-1-19-fabric-mc1-20-1.pw.toml"
+hash = "82a63f269c045c0e84820151014913a6e71bd054ca7963e6be62bacda78a3097"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries-1-20-3-1-42-fabric.pw.toml"
+hash = "7e775cf2a4e8e8eff03b61a11834f8ed161c79aaf6ef8fbacf6d762a9ce064ff"
+metafile = true
+
+[[files]]
+file = "mods/terrablender-fabric-1-20-1-3-0-1-10.pw.toml"
+hash = "3d7e2c5cce26f1024ae06bcc456c7a5210792754a8caa514e82e831f268386a0"
+metafile = true
+
+[[files]]
+file = "mods/terralith-1-20-x-v2-5-4.pw.toml"
+hash = "61a2f55998082b3198055381d93d3740d8f169a1cf69dd97f047204e1bb34293"
+metafile = true
+
+[[files]]
+file = "mods/theorcs-fabric-1-20-x-1-0.pw.toml"
+hash = "9595890db4673e7a1d23e4f415904066e4486be5172d37a24842750fabb8d146"
+metafile = true
+
+[[files]]
+file = "mods/trashslot-fabric-1-20-1-15-1-3.pw.toml"
+hash = "529034af29dea2888b24461380f71b08c47f94219ea895273dd1cb529957900f"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack-fabric-1-20-1-9-1-46.pw.toml"
+hash = "6e3388d7e56d1fa8cc92c2bccbb8f9b2531d2d34baf932d4a80e781913b30154"
+metafile = true
+
+[[files]]
+file = "mods/travelerstitles-1-20-fabric-4-0-2.pw.toml"
+hash = "87a4e9e9ab90293580a2022d6fa95bd3e92e5ab89bada6493f47c0f4de16f382"
+metafile = true
+
+[[files]]
+file = "mods/trinkets-3-7-2.pw.toml"
+hash = "5922c293359cd27ec8b7c8b7a9510f0f99df135f864b5a3a5fd20c1f31514025"
+metafile = true
+
+[[files]]
+file = "mods/underground-village-1-5-2.pw.toml"
+hash = "62135be24b169e0b9deb4817763a31b8d8726b9ad1852c01eeb0e45eaa28daa6"
+metafile = true
+
+[[files]]
+file = "mods/uranus-2-2-6-1-20-1-fabric.pw.toml"
+hash = "b7c525559bd0f2ba6b14555dfa0a3ba9c76866e100cf2ba72f6fa7b5bdb08d35"
+metafile = true
+
+[[files]]
+file = "mods/watut-fabric-1-20-1-1-2-3.pw.toml"
+hash = "1e26b9e35561139a6592f849eb81e5b1176d24c0597d608684cffb8b536d90be"
+metafile = true
+
+[[files]]
+file = "mods/waystones-fabric-1-20-1-14-1-18.pw.toml"
+hash = "a5c017c65da8d7e5cd0326150c54adbe87c996c490fc22f233ee2c9cf144e441"
+metafile = true
+
+[[files]]
+file = "mods/wizards-1-4-1-1-20-1.pw.toml"
+hash = "10b3af23278bf207057a9977b148dcdb0f6184f10dcebe2011d19ea5b60b2bbd"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-fabric-1-20-1-25-3-5.pw.toml"
+hash = "b3361a56f3322d70d34d30c7ab4c68158283b779f418dd83daa3bc599705f205"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-1-20-1-1-40-6.pw.toml"
+hash = "d7f53b12f737f74b6ba9c3d7f42c4336110057a3a290db0ebfb637d14438a14b"
+metafile = true
+
+[[files]]
+file = "mods/youre-in-grave-danger-fabric-2-0-16.pw.toml"
+hash = "7ade7bd1fc3ecce131f47e24db38fad2e6cd4578cb1b61fed9ed98acb258c27b"
+metafile = true
+
+[[files]]
+file = "mods/yungsapi-1-20-fabric-4-0-6.pw.toml"
+hash = "09aec56ca6e190b26d998678463bebaf04e551a24fc5c2d1d1f8b09e4b337f7b"
+metafile = true
+
+[[files]]
+file = "mods/yungsbettercaves-1-20-1-fabric-2-0-5.pw.toml"
+hash = "5c192b2c9a78bd582ad3cd3be15def4c6508259d19a1948ce8579ed01d32dc97"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterdeserttemples-1-20-fabric-3-0-3.pw.toml"
+hash = "cf0a06946d4b498da15c3765ab587eb5aa69f8af8dbde42f711362807fa9a29b"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterdungeons-1-20-fabric-4-0-4.pw.toml"
+hash = "5d680d4513f0c57e84e4e21db3c5ea80fa1143d16e8f617db4ddd320fb75e6d4"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterendisland-1-20-fabric-2-0-6.pw.toml"
+hash = "f1531daabd1578f217cb8fd5f8a5b51edbfc1a9e19c188dca7a5dcc5b4b2ec1e"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterjungletemples-1-20-fabric-2-0-5.pw.toml"
+hash = "aa3b1faa32b2dc49f977a61b49e1a81f00226f76b2743415adb841b7009e98d1"
+metafile = true
+
+[[files]]
+file = "mods/yungsbettermineshafts-1-20-fabric-4-0-4.pw.toml"
+hash = "c3e4e6ed4e2e41c5677f0306da7b31b47406d5a3780035bc85cf2265852fc6f5"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetternetherfortresses-1-20-fabric-2-0-6.pw.toml"
+hash = "b663298bd0268003e6ac72517285794213d2f764eb3ff94673226d8eb2342fcf"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetteroceanmonuments-1-20-fabric-3-0-4.pw.toml"
+hash = "bded94d7297200185713a3f9a3cb525dfe08fec92598511ecddaf3133bb0eeb4"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterstrongholds-1-20-fabric-4-0-3.pw.toml"
+hash = "7003e5ddaf4e969726021247def95237ef66dc51184e346c579fb0ab729f5517"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterwitchhuts-1-20-fabric-3-0-3.pw.toml"
+hash = "2145632a99eee61df0e48405d61a68c84d0a5e299f6646f1a05b9795f7720167"
+metafile = true
+
+[[files]]
+file = "mods/yungsbridges-1-20-fabric-4-0-3.pw.toml"
+hash = "13884dc82c4669bf4eafaf6864f57d03ea329e781d75716c5306d301ba2be857"
+metafile = true
+
+[[files]]
+file = "mods/yungscavebiomes-1-20-1-fabric-2-0-5.pw.toml"
+hash = "7cab64b0f9a0c95bb758e874f7bd1582d1ff710b6d7d3395c1c1f07e254be9a1"
+metafile = true
+
+[[files]]
+file = "mods/yungsextras-1-20-fabric-4-0-3.pw.toml"
+hash = "6d689ae59f58da2f3d326dbdcb5ea36167e795a0ee07945779eb914e79ad6d5d"
+metafile = true
+
+[[files]]
+file = "mods/zenith-1-2-5-1-20-1.pw.toml"
+hash = "651ae79774f97ab0cb2bddc5a06acbf880086e56dbee96e67362e7d53108e6c5"
+metafile = true
+
+[[files]]
+file = "mods/zenith-attributes-0-2-10.pw.toml"
+hash = "4f9097d35873bb841f77c41898458da35d9df6a56615d2ddcd11e68eda6b69a6"
+metafile = true

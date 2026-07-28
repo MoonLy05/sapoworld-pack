@@ -1,0 +1,8 @@
+name = "FarmersDelight-1.20.1-2.4.1_refabricated"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=FarmersDelight-1.20.1-2.4.1%2Brefabricated.jar"
+hash-format = "sha256"
+hash = "81d78e10b58e220bffbe4932de5486ac2127efc37908e89161237a34f0828fac"

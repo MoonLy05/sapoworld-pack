@@ -1,0 +1,8 @@
+name = "chisel-fabric-2.0.0_mc1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=chisel-fabric-2.0.0%2Bmc1.20.1.jar"
+hash-format = "sha256"
+hash = "c328a6a27dd174463721de02fdd292db029eb42a51d6979ef50e71b97c2caac8"

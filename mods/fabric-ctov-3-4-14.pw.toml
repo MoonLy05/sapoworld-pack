@@ -1,0 +1,8 @@
+name = "[fabric]ctov-3.4.14"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=%5Bfabric%5Dctov-3.4.14.jar"
+hash-format = "sha256"
+hash = "0d40c400db89eb5bdd8e4173707525e2e0301fd15d59073bd9b9712ffa7c37e4"

@@ -1,0 +1,8 @@
+name = "moonlight-1.20-2.16.22-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=moonlight-1.20-2.16.22-fabric.jar"
+hash-format = "sha256"
+hash = "26fabb3644b19d635ee21bdceaf67599f5e684f9a02f7c58c690f04db3f54f24"

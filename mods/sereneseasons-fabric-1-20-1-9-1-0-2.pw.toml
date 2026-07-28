@@ -1,0 +1,8 @@
+name = "SereneSeasons-fabric-1.20.1-9.1.0.2"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=SereneSeasons-fabric-1.20.1-9.1.0.2.jar"
+hash-format = "sha256"
+hash = "c5391b4fba7a6fc97c37737dc20cd4784702c444237d7e8b8122cc4c66ca3747"

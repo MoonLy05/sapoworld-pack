@@ -1,0 +1,8 @@
+name = "aether-1.20.1-1.5.2-beta.9-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=aether-1.20.1-1.5.2-beta.9-fabric.jar"
+hash-format = "sha256"
+hash = "f88db1601a634b1c4e7c9a5b45f5a1f2635621ed6c2dcb289ea3bca261f452ef"

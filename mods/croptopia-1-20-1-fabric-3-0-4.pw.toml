@@ -1,0 +1,8 @@
+name = "Croptopia-1.20.1-FABRIC-3.0.4"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Croptopia-1.20.1-FABRIC-3.0.4.jar"
+hash-format = "sha256"
+hash = "f04b09bdd0c6843b3282efcd39203e747ef1cbef1277d5eef9c6c674c75fc854"

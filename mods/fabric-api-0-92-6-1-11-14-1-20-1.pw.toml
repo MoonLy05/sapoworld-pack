@@ -1,0 +1,8 @@
+name = "fabric-api-0.92.6_1.11.14_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=fabric-api-0.92.6%2B1.11.14%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "9b140af437581d32e5ee17d20f8fe882000e6a34cba85c152ae5bccc9570cc03"

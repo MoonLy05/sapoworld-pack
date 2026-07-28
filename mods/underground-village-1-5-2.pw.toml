@@ -1,0 +1,8 @@
+name = "Underground_Village-1.5.2"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Underground_Village-1.5.2.jar"
+hash-format = "sha256"
+hash = "2c58421aaa80123b4e695c3d7257d79f1692e7587f32c5f5d6cb5fcd9f3f4ad4"

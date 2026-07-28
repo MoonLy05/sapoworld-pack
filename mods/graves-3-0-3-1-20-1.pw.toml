@@ -1,0 +1,8 @@
+name = "graves-3.0.3_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=graves-3.0.3%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "d606625c99a4e9becf743bf9d889aa1b9d65cce92ceedd158cb33169c695c46f"

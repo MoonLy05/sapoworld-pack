@@ -1,0 +1,8 @@
+name = "CerbonsAPI-Fabric-1.20.1-1.1.0"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=CerbonsAPI-Fabric-1.20.1-1.1.0.jar"
+hash-format = "sha256"
+hash = "e60fd27ace48be97e487079bafeabbcf4eee86707b4b831b21e4f10519bf9ab6"

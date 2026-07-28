@@ -1,0 +1,8 @@
+name = "bclib-3.0.14"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=bclib-3.0.14.jar"
+hash-format = "sha256"
+hash = "391fa2a8d7e369b088c66d1f230c3951e1d83f19d60555b2efea5394d8bcfc51"

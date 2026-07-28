@@ -1,0 +1,8 @@
+name = "Clumps-fabric-1.20.1-12.0.0.4"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Clumps-fabric-1.20.1-12.0.0.4.jar"
+hash-format = "sha256"
+hash = "a0d0ce5923745b852de93cd831336992512f884e26872287e0a4af13e4acc67b"

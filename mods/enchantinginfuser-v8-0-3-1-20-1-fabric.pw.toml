@@ -1,0 +1,8 @@
+name = "EnchantingInfuser-v8.0.3-1.20.1-Fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=EnchantingInfuser-v8.0.3-1.20.1-Fabric.jar"
+hash-format = "sha256"
+hash = "12ddb587239765a2f24e90f2689d6199515f66f84a6599d29937cee54ef250da"

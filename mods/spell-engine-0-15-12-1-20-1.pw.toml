@@ -1,0 +1,8 @@
+name = "spell_engine-0.15.12_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=spell_engine-0.15.12%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "abb0ab23961a563d5307d8527f718c0eed4f7f96312178960da4e6769a1012f2"

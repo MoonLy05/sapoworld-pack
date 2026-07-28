@@ -1,0 +1,8 @@
+name = "polymorph-fabric-0.49.10_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=polymorph-fabric-0.49.10%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "05b611960c486c745db6a32b92951dfcb80b26ba2e7b96e12a6f43517830cffb"

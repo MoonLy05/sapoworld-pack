@@ -1,0 +1,8 @@
+name = "ShieldAPI-1.0.1_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=ShieldAPI-1.0.1%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "23cdff920570733e741dd1dcb39fd2715a6f2d908c069cb1266ed8712e91a58d"

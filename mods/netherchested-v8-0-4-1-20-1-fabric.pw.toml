@@ -1,0 +1,8 @@
+name = "NetherChested-v8.0.4-1.20.1-Fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=NetherChested-v8.0.4-1.20.1-Fabric.jar"
+hash-format = "sha256"
+hash = "bdb3ff5c4737661c823e9ce8f7698d3afad02339b0adf730e24d359a90e1e26b"

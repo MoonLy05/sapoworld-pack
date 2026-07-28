@@ -1,0 +1,8 @@
+name = "YungsBetterMineshafts-1.20-Fabric-4.0.4"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsBetterMineshafts-1.20-Fabric-4.0.4.jar"
+hash-format = "sha256"
+hash = "0a4657689217339a1f6079a2d9dda03f6d01beacac59c14e093ded3357db2b86"

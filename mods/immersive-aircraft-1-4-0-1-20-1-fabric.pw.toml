@@ -1,0 +1,8 @@
+name = "immersive_aircraft-1.4.0_1.20.1-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=immersive_aircraft-1.4.0%2B1.20.1-fabric.jar"
+hash-format = "sha256"
+hash = "87c40c0e9308438e1d8bbe2df2ca73245cf0eff95d31509fd6b9dc3716c9b776"

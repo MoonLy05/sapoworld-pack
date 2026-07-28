@@ -1,0 +1,8 @@
+name = "FallingTree-1.20.1-4.1.0"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=FallingTree-1.20.1-4.1.0.jar"
+hash-format = "sha256"
+hash = "d83ff3ae49584177794ed2b2a80b88ea0f0e4e052e2b2bc9a992fade465ea472"

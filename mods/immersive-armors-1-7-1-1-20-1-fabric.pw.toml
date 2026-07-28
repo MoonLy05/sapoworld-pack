@@ -1,0 +1,8 @@
+name = "immersive_armors-1.7.1_1.20.1-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=immersive_armors-1.7.1%2B1.20.1-fabric.jar"
+hash-format = "sha256"
+hash = "ccc9708d1af8571eb20aba579377f742343f1df6b4a0e02fea465a2ccf3ab5e4"

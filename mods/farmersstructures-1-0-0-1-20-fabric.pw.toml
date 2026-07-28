@@ -1,0 +1,8 @@
+name = "FarmersStructures-1.0.0-1.20_fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=FarmersStructures-1.0.0-1.20_fabric.jar"
+hash-format = "sha256"
+hash = "55415c5841165f80bed8716338ee0818a5887a20df932e436e227ba505cfde24"

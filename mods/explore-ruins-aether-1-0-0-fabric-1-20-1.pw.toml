@@ -1,0 +1,8 @@
+name = "explore_ruins_aether-1.0.0-fabric-1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=explore_ruins_aether-1.0.0-fabric-1.20.1.jar"
+hash-format = "sha256"
+hash = "90a7997d2be0fc80aaddfea484c1b90ea49efabae0c42146198be7b5bc00e0d6"

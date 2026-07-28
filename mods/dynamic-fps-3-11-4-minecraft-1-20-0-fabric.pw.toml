@@ -1,0 +1,8 @@
+name = "dynamic-fps-3.11.4_minecraft-1.20.0-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=dynamic-fps-3.11.4%2Bminecraft-1.20.0-fabric.jar"
+hash-format = "sha256"
+hash = "d143dcde4680fc9bd706b535728b04ff973e099bd5477f87ffa399eef76619ab"

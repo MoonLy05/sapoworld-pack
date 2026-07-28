@@ -1,0 +1,8 @@
+name = "levelz-1.4.13"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=levelz-1.4.13.jar"
+hash-format = "sha256"
+hash = "0c5f9fe786f6a4c65bbdf42406706009d724ab17dda68017ea9c2cdfb2458927"

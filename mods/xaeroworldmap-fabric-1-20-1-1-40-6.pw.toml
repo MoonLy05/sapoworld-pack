@@ -1,0 +1,8 @@
+name = "xaeroworldmap-fabric-1.20.1-1.40.6"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=xaeroworldmap-fabric-1.20.1-1.40.6.jar"
+hash-format = "sha256"
+hash = "41f8be43d08de98484e4134094d8924d002f1bf97c9732cd5defeaa0b76c3f3e"

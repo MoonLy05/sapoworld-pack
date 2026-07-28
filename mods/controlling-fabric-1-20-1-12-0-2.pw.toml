@@ -1,0 +1,8 @@
+name = "Controlling-fabric-1.20.1-12.0.2"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Controlling-fabric-1.20.1-12.0.2.jar"
+hash-format = "sha256"
+hash = "bc7eced182b73adf773be705f21081bf24854fb5162c0426c6bb6d55e9b88d38"

@@ -1,0 +1,8 @@
+name = "NaturesCompass-1.20.1-2.2.3-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=NaturesCompass-1.20.1-2.2.3-fabric.jar"
+hash-format = "sha256"
+hash = "1869e52d9a306d40063c69f53261e991ecd76dea613216098a196520cebb4aa7"

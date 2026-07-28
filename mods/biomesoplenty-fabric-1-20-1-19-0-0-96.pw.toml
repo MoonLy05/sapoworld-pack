@@ -1,0 +1,8 @@
+name = "BiomesOPlenty-fabric-1.20.1-19.0.0.96"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=BiomesOPlenty-fabric-1.20.1-19.0.0.96.jar"
+hash-format = "sha256"
+hash = "5da394d30ef3783908c6a771c833e4c00e589f65c4b9ece55a398cb3c9b47fbe"

@@ -1,0 +1,8 @@
+name = "LockAndBlock-0.10.1_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=LockAndBlock-0.10.1%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "6383a6837a7522c0fb983eba351299aa9a40a7a1dddf7d040ef69748f78395e4"

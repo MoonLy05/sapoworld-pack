@@ -1,0 +1,8 @@
+name = "badpackets-fabric-0.4.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=badpackets-fabric-0.4.3.jar"
+hash-format = "sha256"
+hash = "4a6b84ce20d7a35d17ef86fe29417de6f25704f478ee2f5f92c7c2ee76ea899e"

@@ -1,0 +1,8 @@
+name = "wizards-1.4.1_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=wizards-1.4.1%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "e968f8b836716a6f6c21f6f9a44304b2aef64490c6f75bb54de9007db229aab6"

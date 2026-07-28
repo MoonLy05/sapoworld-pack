@@ -1,0 +1,8 @@
+name = "Ribbits-1.20.1-Fabric-3.0.5"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=Ribbits-1.20.1-Fabric-3.0.5.jar"
+hash-format = "sha256"
+hash = "cc5863afb0b164669df77726cb6b6dc108523801f1fa4ce859471afc7f3ab0ab"

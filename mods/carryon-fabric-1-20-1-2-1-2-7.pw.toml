@@ -1,0 +1,8 @@
+name = "carryon-fabric-1.20.1-2.1.2.7"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=carryon-fabric-1.20.1-2.1.2.7.jar"
+hash-format = "sha256"
+hash = "8d25fb164fc4cc15cd9123a915c880c55527efe3fec26b2c7febf09e65c6ebdd"

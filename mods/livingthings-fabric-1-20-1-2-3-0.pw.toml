@@ -1,0 +1,8 @@
+name = "livingthings-fabric-1.20.1-2.3.0"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=livingthings-fabric-1.20.1-2.3.0.jar"
+hash-format = "sha256"
+hash = "5454ce7275fc8f776e8174e46786ce6c6115c947e9c5bc5b68c24e9f9bb3c279"

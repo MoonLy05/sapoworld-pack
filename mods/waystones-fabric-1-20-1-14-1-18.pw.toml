@@ -1,0 +1,8 @@
+name = "waystones-fabric-1.20.1-14.1.18"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=waystones-fabric-1.20.1-14.1.18.jar"
+hash-format = "sha256"
+hash = "118c0df6655ef401993e3b807c1ebc8276ceab2ac1d878727d9c7b8e2d14caa9"

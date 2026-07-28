@@ -1,0 +1,8 @@
+name = "bendy-lib-fabric-4.0.0"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=bendy-lib-fabric-4.0.0.jar"
+hash-format = "sha256"
+hash = "ff7aacff591da1a0380e8cd9a896473fe7eee19ea87ec36ea766e22931890af7"

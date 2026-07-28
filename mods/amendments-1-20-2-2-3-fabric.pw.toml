@@ -1,0 +1,8 @@
+name = "amendments-1.20-2.2.3-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=amendments-1.20-2.2.3-fabric.jar"
+hash-format = "sha256"
+hash = "2d2fdb08a7c0e2b4d1e16f1751dece9dfb041a514714902d21d208cd2cdb1a62"

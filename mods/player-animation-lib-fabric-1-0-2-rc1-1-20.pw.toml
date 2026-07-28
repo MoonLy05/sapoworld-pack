@@ -1,0 +1,8 @@
+name = "player-animation-lib-fabric-1.0.2-rc1_1.20"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=player-animation-lib-fabric-1.0.2-rc1%2B1.20.jar"
+hash-format = "sha256"
+hash = "0b10021fa638997398110777747726b1cb7a27bc3f8ff1b12e2b93ac01784018"

@@ -1,0 +1,8 @@
+name = "open-parties-and-claims-fabric-1.20.1-0.25.8"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=open-parties-and-claims-fabric-1.20.1-0.25.8.jar"
+hash-format = "sha256"
+hash = "f884424f3cf46dbf489e2d20ec92872de952fb52239ce0fe27141dc24bf55d37"

@@ -1,0 +1,8 @@
+name = "YungsBetterStrongholds-1.20-Fabric-4.0.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsBetterStrongholds-1.20-Fabric-4.0.3.jar"
+hash-format = "sha256"
+hash = "122b74d59629bf755663263a4ce43e58a5d13b74e67bea332d44a9bedb51b74a"

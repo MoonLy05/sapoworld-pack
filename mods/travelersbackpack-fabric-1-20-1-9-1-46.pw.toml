@@ -1,0 +1,8 @@
+name = "travelersbackpack-fabric-1.20.1-9.1.46"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=travelersbackpack-fabric-1.20.1-9.1.46.jar"
+hash-format = "sha256"
+hash = "90fc06eab5ab0b03c7623489489e1a193460b3e847100eecfdf8348ec8cbc7b0"

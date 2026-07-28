@@ -1,0 +1,13 @@
+name = "SapoWorld-3"
+author = "MoonLy"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a9546b6458bee5456dfe6b791751c7c4ef925e51cad11584f54f09736d29bd14"
+
+[versions]
+fabric = "0.19.3"
+minecraft = "1.20.1"

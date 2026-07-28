@@ -1,0 +1,8 @@
+name = "libraryferret-fabric-1.20.1-4.0.0"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=libraryferret-fabric-1.20.1-4.0.0.jar"
+hash-format = "sha256"
+hash = "77f517ebd80de51f9f87ad9c4d922b34c40d7c5fb68aed6d974ceed0db61b86d"

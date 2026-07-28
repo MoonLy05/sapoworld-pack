@@ -1,0 +1,8 @@
+name = "mcw-mcwfences-1.2.1-mc1.20.1fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=mcw-mcwfences-1.2.1-mc1.20.1fabric.jar"
+hash-format = "sha256"
+hash = "0d9e4b03246de9364b85adfce6fee3354a31f822aec1bca2c8306ebbe09a89c8"

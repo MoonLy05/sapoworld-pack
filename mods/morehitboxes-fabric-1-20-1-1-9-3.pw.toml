@@ -1,0 +1,8 @@
+name = "morehitboxes-fabric-1.20.1-1.9.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=morehitboxes-fabric-1.20.1-1.9.3.jar"
+hash-format = "sha256"
+hash = "04ca3ccc5001ceb018f14b8e624124970685a0915da768ce896d5703b2553248"

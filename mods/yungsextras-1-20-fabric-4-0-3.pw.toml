@@ -1,0 +1,8 @@
+name = "YungsExtras-1.20-Fabric-4.0.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsExtras-1.20-Fabric-4.0.3.jar"
+hash-format = "sha256"
+hash = "1765d0885e8ebe530ae81f2b2ae3d6d93c842bb04e03bdbde00f2b45c918c97a"

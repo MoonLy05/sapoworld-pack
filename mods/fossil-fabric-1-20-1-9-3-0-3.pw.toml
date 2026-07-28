@@ -1,0 +1,8 @@
+name = "fossil-fabric-1.20.1-9.3.0.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=fossil-fabric-1.20.1-9.3.0.3.jar"
+hash-format = "sha256"
+hash = "d48d9ff1c0456472c988f522d964f8cab6a9c5bfba43dfb9639d656d484149b6"

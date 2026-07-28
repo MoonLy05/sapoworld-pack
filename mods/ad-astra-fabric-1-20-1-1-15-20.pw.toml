@@ -1,0 +1,8 @@
+name = "ad_astra-fabric-1.20.1-1.15.20"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=ad_astra-fabric-1.20.1-1.15.20.jar"
+hash-format = "sha256"
+hash = "a8e35d0c92e50b13fb9cd07217f55f580e64a14178f82fcdfea47109a1678246"

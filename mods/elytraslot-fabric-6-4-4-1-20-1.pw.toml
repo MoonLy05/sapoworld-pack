@@ -1,0 +1,8 @@
+name = "elytraslot-fabric-6.4.4_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=elytraslot-fabric-6.4.4%2B1.20.1.jar"
+hash-format = "sha256"
+hash = "ba49a677be30a9b003c2889c5f1bec1db95f875802adb8ae659bd64d7cc3b24d"

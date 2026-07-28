@@ -1,0 +1,8 @@
+name = "PuzzlesLib-v8.1.33-1.20.1-Fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=PuzzlesLib-v8.1.33-1.20.1-Fabric.jar"
+hash-format = "sha256"
+hash = "855034e7a858f2f9ee76c1181aa1f4d5b9e605d63d8a81f7bba155faba2da7c5"

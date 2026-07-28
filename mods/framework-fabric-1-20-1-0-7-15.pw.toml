@@ -1,0 +1,8 @@
+name = "framework-fabric-1.20.1-0.7.15"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=framework-fabric-1.20.1-0.7.15.jar"
+hash-format = "sha256"
+hash = "c44101a83a01b2a9daa6388ec171314e827048ef5ea572fd7b5239b851658690"

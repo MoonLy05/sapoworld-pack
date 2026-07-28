@@ -1,0 +1,8 @@
+name = "libIPN-fabric-1.20-4.0.2"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=libIPN-fabric-1.20-4.0.2.jar"
+hash-format = "sha256"
+hash = "3e75c8d8c32b2dfbf7bb1cdd91f5b0d30bb39eb43ecfcf1c25ca093409c1a606"

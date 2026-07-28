@@ -1,0 +1,8 @@
+name = "jobsaddon-1.1.6"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=jobsaddon-1.1.6.jar"
+hash-format = "sha256"
+hash = "54fc578cdfeac48a600073bf8bb6c4358c044e290751ca2ecb454ac020058a6c"

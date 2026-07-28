@@ -1,0 +1,8 @@
+name = "justzoom_fabric_2.1.0_MC_1.20.1"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=justzoom_fabric_2.1.0_MC_1.20.1.jar"
+hash-format = "sha256"
+hash = "feb1442828c93f37a62d1dff5a5284b9c9e6a86a051e67aaa871ea51dba1f813"

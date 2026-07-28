@@ -1,0 +1,8 @@
+name = "architectury-9.2.14-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=architectury-9.2.14-fabric.jar"
+hash-format = "sha256"
+hash = "bd7a7032bedb2ff96c6991a846a44c857336a51442a105f5859017e8ba9d1321"

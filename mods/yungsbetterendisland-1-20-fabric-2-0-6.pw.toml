@@ -1,0 +1,8 @@
+name = "YungsBetterEndIsland-1.20-Fabric-2.0.6"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=YungsBetterEndIsland-1.20-Fabric-2.0.6.jar"
+hash-format = "sha256"
+hash = "8e6183a380c17677d23d5d7790d04bf18589ed12867460ece32327e8765046fa"

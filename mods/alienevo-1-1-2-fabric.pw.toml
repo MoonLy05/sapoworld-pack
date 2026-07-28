@@ -1,0 +1,8 @@
+name = "AlienEvo-1.1.2-fabric"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=AlienEvo-1.1.2-fabric.jar"
+hash-format = "sha256"
+hash = "b8b27f8879754eb58c2533b288ea0ae7f86fbfbcfb8f48f1a12b376001357752"

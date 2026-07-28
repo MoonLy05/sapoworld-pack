@@ -1,0 +1,8 @@
+name = "watut-fabric-1.20.1-1.2.3"
+filename = "download"
+side = "both"
+
+[download]
+url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=watut-fabric-1.20.1-1.2.3.jar"
+hash-format = "sha256"
+hash = "1f3da9141ca583b1bcc706e9826aa79d788b2b0c59202508c596526dc1016e67"
