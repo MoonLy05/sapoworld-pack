@@ -316,13 +316,13 @@ hash = "508ea314ae9e33691bc53165623705fef0310967184030f2b946fe7beaa90d19"
 metafile = true
 
 [[files]]
-file = "mods/fabric-api-0-92-6-1-11-14-1-20-1.pw.toml"
-hash = "adecd5b7e6c73ad0d994d694aae48f1cd44e93f139804c29e4e56226e05707b7"
+file = "mods/fabric-api-0-92-6-1-20-1.pw.toml"
+hash = "970f05fa5c29d26553df6f9e7cfb31b3badf1c9d568a8d60594172a13d19d696"
 metafile = true
 
 [[files]]
-file = "mods/fabric-api-0-92-6-1-20-1.pw.toml"
-hash = "970f05fa5c29d26553df6f9e7cfb31b3badf1c9d568a8d60594172a13d19d696"
+file = "mods/fabric-api.pw.toml"
+hash = "5cbcd9395c1788ed7a1356e392a4483a30d903312faffd9795c6dee9afba3fac"
 metafile = true
 
 [[files]]
@@ -663,6 +663,11 @@ metafile = true
 [[files]]
 file = "mods/oceansdelight-fdrf-fabric-1-0-2-1-20.pw.toml"
 hash = "58004062ffc13786f910dcbdce6ae3ea834b56a6da303eab47f4a4c04bb1f3a9"
+metafile = true
+
+[[files]]
+file = "mods/ok-zoomer.pw.toml"
+hash = "55cf2cd1b77783d435f230dc0fc943288bc948130d69a2afc108a316a249a3c9"
 metafile = true
 
 [[files]]
