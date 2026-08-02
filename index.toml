@@ -276,6 +276,11 @@ hash = "3e698ebf69560beb205b54441eefbb7353766694c5329fec603cf1dab9623b36"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "63966d5a31c8d1b2f5d23706c55bccd574d4d94ba2527406772b6c6c0963d9db"
+metafile = true
+
+[[files]]
 file = "mods/enchantinginfuser-v8-0-3-1-20-1-fabric.pw.toml"
 hash = "4b11eb3b038da8356029be5249db1fad68dfc116b262963e499a52861363b601"
 metafile = true
@@ -768,11 +773,6 @@ metafile = true
 [[files]]
 file = "mods/rogues-1-2-0-1-20-1.pw.toml"
 hash = "f348ee3e6591d539e3c7ee1503517be712eee528b4c9f21f279f6e85d1ea6fbc"
-metafile = true
-
-[[files]]
-file = "mods/roughlyenoughitems-12-1-785-fabric.pw.toml"
-hash = "4cf0058a3bc9735fbafee37010bd5dc08dd5a3ccacd1a1541bcd378b0f22a0a3"
 metafile = true
 
 [[files]]

@@ -1,8 +1,0 @@
-name = "RoughlyEnoughItems-12.1.785-fabric"
-filename = "RoughlyEnoughItems-12.1.785-fabric.jar"
-side = "both"
-
-[download]
-url = "https://cloud.dogocorp.org/index.php/s/LYmSJxz8yjge2pS/download?path=%2F&files=RoughlyEnoughItems-12.1.785-fabric.jar"
-hash-format = "sha256"
-hash = "15c266941018afbb84c0a213b8c5d22f85c47ba07904adcfa1500c6c7311ac00"
