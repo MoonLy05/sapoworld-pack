@@ -356,6 +356,11 @@ hash = "dffc9d06e5f7921acdb711b5d2b942d847b7d6939ea84b2da4934018d43ec9d2"
 metafile = true
 
 [[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "86cbfa8adbbb8be527f95aca49b427f892aa780773df141dfd7f4ffd02740bbd"
+metafile = true
+
+[[files]]
 file = "mods/forgeconfigapiport-v8-0-3-1-20-1-fabric.pw.toml"
 hash = "c930994d19a364456fb28beee8a5ccc7d0a160a86b4db422d6ea745b5ecd35b4"
 metafile = true
@@ -496,6 +501,11 @@ hash = "53f0981b6821c6c1734b9968b29d9b25cacf7be9d27a567dcbec2380b4c1601c"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "9063bac3fdf585a43d318e3f9773475a28ecb8fe80bc7689cc480851eef97420"
+metafile = true
+
+[[files]]
 file = "mods/kubejs-fabric-2001-6-5-build-16.pw.toml"
 hash = "f312d269b5f79e99ae50dddf9d568edcd3e66b9f0e867ff6a84a8ae6fbde351d"
 metafile = true
@@ -528,6 +538,11 @@ metafile = true
 [[files]]
 file = "mods/litematica-fabric-1-20-1-0-15-3.pw.toml"
 hash = "33edd0d5e0956234bd4c1f4299a935529e7a8fa8c5157de5d6913a92759a18ea"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "c8695e51366b601c5e9118a5d5650d234cc25fc8d1f90ebd186c17c199ba7fca"
 metafile = true
 
 [[files]]
