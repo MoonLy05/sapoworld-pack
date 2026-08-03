@@ -456,11 +456,6 @@ hash = "0a1c25dfddfe96be15bc6763afc18edc54c59a4876d9828d3e70140cac6604b2"
 metafile = true
 
 [[files]]
-file = "mods/inventory-sorting.pw.toml"
-hash = "b5661c408bd1b00cdfff31a4e02133d09c6da01bc47bec347313be4f614b269b"
-metafile = true
-
-[[files]]
 file = "mods/invsort.pw.toml"
 hash = "9ce3962ae1c09a069a050279e0f512d6cd7c774a11e130316a17f5de58193883"
 metafile = true
