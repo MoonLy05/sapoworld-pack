@@ -456,6 +456,11 @@ hash = "0a1c25dfddfe96be15bc6763afc18edc54c59a4876d9828d3e70140cac6604b2"
 metafile = true
 
 [[files]]
+file = "mods/inventory-sorting.pw.toml"
+hash = "b5661c408bd1b00cdfff31a4e02133d09c6da01bc47bec347313be4f614b269b"
+metafile = true
+
+[[files]]
 file = "mods/iris-1-7-6-mc1-20-1.pw.toml"
 hash = "364beb3cf4cde5946aaae50af3bf93a4d82da6f17370cc5a2157bce07dad914f"
 metafile = true
