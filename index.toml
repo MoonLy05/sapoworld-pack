@@ -686,6 +686,11 @@ hash = "a3b1172ccdd729e44c69d9f00ca752978b7061f6117ff2cff00d9c2068e880a4"
 metafile = true
 
 [[files]]
+file = "mods/packed-up-backpacks.pw.toml"
+hash = "3bff3e18faeb4c61089e1de687f7c0f3fe66d6a340ef39cf3d14c62f4b5abfe9"
+metafile = true
+
+[[files]]
 file = "mods/paladins-1-4-0-1-20-1.pw.toml"
 hash = "27ca0e9540dd14d387a923a3fa0d73355ec29e809cbd9cbde02e26f74f145752"
 metafile = true
@@ -853,6 +858,16 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642corelib-1-1-19-fabric-mc1-20-1.pw.toml"
 hash = "e779797c937e5f0e7b139bc3a308c91a0adbeabb99b4bc55f3dc424e879126b5"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "caa507edc23c21df56cda8b40d30d74eaa999b19bf2fe4e2b53cf9a256e1ac76"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "f7d9fd36656f9da6a9db8d50c9f0b450d83143edd280f062d107d75e6085b878"
 metafile = true
 
 [[files]]

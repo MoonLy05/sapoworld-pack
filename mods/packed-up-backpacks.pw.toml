@@ -1,0 +1,13 @@
+name = "Packed Up (Backpacks)"
+filename = "packedup-1.1.0-fabric-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZbFzEauY/versions/KOVsg7Xr/packedup-1.1.0-fabric-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "971b5faefe3d421455dd0085cf42230cee46dabc92df4ba7f72acf887ddca2a0254399805a904426f6a6e0add1bfeb1428c6d34fe7a1604adf38ba1a01a409b7"
+
+[update]
+[update.modrinth]
+mod-id = "ZbFzEauY"
+version = "KOVsg7Xr"
