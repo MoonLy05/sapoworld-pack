@@ -1,0 +1,13 @@
+name = "InvSort"
+filename = "inventory-sort-3.4.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/V38RsqtI/versions/Ucn2ecsC/inventory-sort-3.4.0.jar"
+hash-format = "sha512"
+hash = "04600ff6fdff4eaaf83b0bf4d7ad10f861f824c25dec7ac38fe360a6bf8d273f94d79f695b2819695b1a62db5fb8321230ce1516aa828c1bbea8a6819a8ad986"
+
+[update]
+[update.modrinth]
+mod-id = "V38RsqtI"
+version = "Ucn2ecsC"

@@ -461,6 +461,11 @@ hash = "b5661c408bd1b00cdfff31a4e02133d09c6da01bc47bec347313be4f614b269b"
 metafile = true
 
 [[files]]
+file = "mods/invsort.pw.toml"
+hash = "9ce3962ae1c09a069a050279e0f512d6cd7c774a11e130316a17f5de58193883"
+metafile = true
+
+[[files]]
 file = "mods/iris-1-7-6-mc1-20-1.pw.toml"
 hash = "364beb3cf4cde5946aaae50af3bf93a4d82da6f17370cc5a2157bce07dad914f"
 metafile = true
